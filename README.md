@@ -131,7 +131,7 @@ Open Grimoire and describe your application idea. Type `K` to view command short
 </td>
 <td width="50%" valign="top">
 
-### [OpenAI Canvas (Native)](https://help.openai.com/en/articles/9892604-canvas-faq)
+### [OpenAI Canvas (Native)](https://help.openai.com/en/articles/8785307-writing-with-canvas-in-chatgpt)
 
 OpenAI's native workspace for coding and writing. Instead of generating code in a standard chat bubble, Canvas opens a dedicated side-panel editor where ChatGPT can highlight specific lines, suggest inline edits, add logs, and refactor functions in real-time.
 
@@ -806,7 +806,7 @@ Install via `npx skills add nextlevelbuilder/ui-ux-pro-max-skill --agent claude-
 </td>
 <td width="50%" valign="top">
 
-### [vercel-react-best-practices](https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-react-best-practices)
+### [vercel-react-best-practices](https://github.com/vercel-labs/agent-skills/blob/main/skills/react-best-practices/SKILL.md)
 
 React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements.
 
@@ -1582,7 +1582,7 @@ Add MCP server configurations into `~/.gemini/mcp.json` or run `gemini mcp add <
 <tr>
 <td width="50%" valign="top">
 
-### [Google Flights & Hotels Extension](https://support.google.com/gemini/answer/13853874)
+### [Google Flights & Hotels Extension](https://support.google.com/gemini/answer/13700209)
 
 Direct access to live flight schedules, pricing comparisons, hotel availability, and itinerary planning powered by Google Travel infrastructure.
 
@@ -1592,7 +1592,7 @@ Reference `@Google Flights` or `@Google Hotels` in your prompt (e.g., `@Google F
 </td>
 <td width="50%" valign="top">
 
-### [Google Maps & Local Intelligence Extension](https://support.google.com/gemini/answer/13853874)
+### [Google Maps & Local Intelligence Extension](https://support.google.com/gemini/answer/13700209)
 
 Integrates Google Maps geospatial data, real-time routing, business information, and location-based discovery directly into Gemini conversational reasoning.
 
@@ -1604,7 +1604,7 @@ Reference `@Google Maps` in your prompt (e.g., `@Google Maps find coffee shops w
 <tr>
 <td width="50%" valign="top">
 
-### [Google Workspace Extension](https://support.google.com/gemini/answer/13686891)
+### [Google Workspace Extension](https://support.google.com/gemini/answer/13700209)
 
 Connects Gemini directly to your Google Workspace account (Gmail, Google Drive, Docs, Sheets, Slides, and Google Calendar). Allows users to summarize email threads, extract actionable items from Drive PDFs/spreadsheets, schedule events, and cross-reference documents directly in chat.
 
@@ -1614,7 +1614,7 @@ Enable the Workspace extension in Gemini Settings (`Extensions` toggle). In your
 </td>
 <td width="50%" valign="top">
 
-### [YouTube Extension](https://support.google.com/gemini/answer/13853874)
+### [YouTube Extension](https://support.google.com/gemini/answer/13700209)
 
 Enables real-time video understanding, chapter breakdown, transcript search, and multi-hour lecture summarization across any public YouTube URL without downloading media files.
 
@@ -2000,7 +2000,7 @@ Command execution, build tool automation, test suite verification, background pr
 <tr>
 <td width="50%" valign="top">
 
-### [BigQuery MCP](https://www.npmjs.com/package/@google-cloud/bigquery-mcp-server)
+### [BigQuery MCP](https://docs.cloud.google.com/bigquery/docs/use-bigquery-mcp)
 
 Direct Google Cloud BigQuery connector exposing enterprise data warehouse datasets. Enables schema discovery, query generation, dry-run cost estimation, and large-scale data analytics over standard SQL.
 
