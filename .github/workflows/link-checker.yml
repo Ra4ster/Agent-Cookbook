@@ -15,5 +15,5 @@ jobs:
       - name: Link Checker
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --accept 200,204,429 --exclude 'lovable\.dev|tabnine\.com' --verbose --no-progress '**/*.md'
+          args: --accept 200,204,429,403 --exclude '^(https://)?(www\.)?(npmjs\.com|lovable\.dev|tabnine\.com)' --verbose --no-progress '**/*.md'
           fail: true

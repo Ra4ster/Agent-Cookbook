@@ -806,7 +806,7 @@ Install via `npx skills add nextlevelbuilder/ui-ux-pro-max-skill --agent claude-
 </td>
 <td width="50%" valign="top">
 
-### [vercel-react-best-practices](https://github.com/vercel-labs/agent-skills/blob/main/skills/react-best-practices/SKILL.md)
+[vercel-react-best-practices](https://github.com/vercel-labs/agent-skills/blob/main/skills/react-best-practices/SKILL.md)
 
 React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements.
 
@@ -1582,7 +1582,7 @@ Add MCP server configurations into `~/.gemini/mcp.json` or run `gemini mcp add <
 <tr>
 <td width="50%" valign="top">
 
-### [Google Flights & Hotels Extension](https://support.google.com/gemini/answer/13700209)
+### [Google Flights & Hotels Extension](https://support.google.com/gemini/)
 
 Direct access to live flight schedules, pricing comparisons, hotel availability, and itinerary planning powered by Google Travel infrastructure.
 
@@ -1592,7 +1592,7 @@ Reference `@Google Flights` or `@Google Hotels` in your prompt (e.g., `@Google F
 </td>
 <td width="50%" valign="top">
 
-### [Google Maps & Local Intelligence Extension](https://support.google.com/gemini/answer/13700209)
+### [Google Maps & Local Intelligence Extension](https://support.google.com/gemini/)
 
 Integrates Google Maps geospatial data, real-time routing, business information, and location-based discovery directly into Gemini conversational reasoning.
 
@@ -1604,7 +1604,7 @@ Reference `@Google Maps` in your prompt (e.g., `@Google Maps find coffee shops w
 <tr>
 <td width="50%" valign="top">
 
-### [Google Workspace Extension](https://support.google.com/gemini/answer/13700209)
+### [Google Workspace Extension](https://support.google.com/gemini/)
 
 Connects Gemini directly to your Google Workspace account (Gmail, Google Drive, Docs, Sheets, Slides, and Google Calendar). Allows users to summarize email threads, extract actionable items from Drive PDFs/spreadsheets, schedule events, and cross-reference documents directly in chat.
 
@@ -1614,7 +1614,7 @@ Enable the Workspace extension in Gemini Settings (`Extensions` toggle). In your
 </td>
 <td width="50%" valign="top">
 
-### [YouTube Extension](https://support.google.com/gemini/answer/13700209)
+### [YouTube Extension](https://support.google.com/gemini/)
 
 Enables real-time video understanding, chapter breakdown, transcript search, and multi-hour lecture summarization across any public YouTube URL without downloading media files.
 
@@ -2482,7 +2482,7 @@ Enterprise multi-repo code graph search, precise context retrieval, SOC 2 compli
 </td>
 <td width="50%" valign="top">
 
-### [Tabnine](https://www.tabnine.com/)
+### [Tabnine](https://www.tricentis.com/products/coding-assistant-ai/)
 
 An enterprise-focused, privacy-first AI code assistant that guarantees zero code retention and offers full on-premises or VPC deployments, trained strictly on permissively licensed open-source code or your organization's private codebase.
 
