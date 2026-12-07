@@ -131,7 +131,7 @@ Open Grimoire and describe your application idea. Type `K` to view command short
 </td>
 <td width="50%" valign="top">
 
-### [OpenAI Canvas (Native)](https://help.openai.com/en/articles/8785307-writing-with-canvas-in-chatgpt)
+### [OpenAI Canvas (Native)](https://academy.openai.com/public/clubs/work-users-ynjqu/resources/canvas)
 
 OpenAI's native workspace for coding and writing. Instead of generating code in a standard chat bubble, Canvas opens a dedicated side-panel editor where ChatGPT can highlight specific lines, suggest inline edits, add logs, and refactor functions in real-time.
 
@@ -2482,7 +2482,7 @@ Enterprise multi-repo code graph search, precise context retrieval, SOC 2 compli
 </td>
 <td width="50%" valign="top">
 
-### [Tabnine](https://www.tricentis.com/products/coding-assistant-ai/)
+### [Tabnine](https://www.tricentis.com/products)
 
 An enterprise-focused, privacy-first AI code assistant that guarantees zero code retention and offers full on-premises or VPC deployments, trained strictly on permissively licensed open-source code or your organization's private codebase.
 
